@@ -1,0 +1,6 @@
+{
+  "name": "صن فيز — صودا الفاكهة الطبيعية",
+  "description": "صن فيز صودا فاكهة طبيعية فوارة في زجاجات أنيقة. فاكهة حقيقية، فوران ناعم، بدون سكر مضاف مع تسوق مباشر بالجنيه المصري.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
